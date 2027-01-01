@@ -11578,7 +11578,7 @@
           "modules": [
             {
               "_id": 102000042,
-              "name": "Rocket Artillery Hitpoints",
+              "name": "Rocket Artillery - Hitpoints",
               "upgrade_resource": "Elixir",
               "levels": [
                 {
@@ -11675,7 +11675,7 @@
             },
             {
               "_id": 102000043,
-              "name": "Rocket Artillery Damage",
+              "name": "Rocket Artillery - Damage",
               "upgrade_resource": "Gold",
               "levels": [
                 {
@@ -11782,7 +11782,7 @@
             },
             {
               "_id": 102000044,
-              "name": "Rocket Artillery Range",
+              "name": "Rocket Artillery - Range",
               "upgrade_resource": "Dark Elixir",
               "levels": [
                 {
@@ -11890,7 +11890,7 @@
           "modules": [
             {
               "_id": 102000045,
-              "name": "Mini-Minion Hive Hitpoints",
+              "name": "Mini-Minion Hive - Hitpoints",
               "upgrade_resource": "Gold",
               "levels": [
                 {
@@ -11987,7 +11987,7 @@
             },
             {
               "_id": 102000046,
-              "name": "Mini-Minion Hive Damage",
+              "name": "Mini-Minion Hive - Damage",
               "upgrade_resource": "Dark Elixir",
               "levels": [
                 {
@@ -12084,7 +12084,7 @@
             },
             {
               "_id": 102000047,
-              "name": "Mini-Minion Hive Attack Cooldown",
+              "name": "Mini-Minion Hive Attack - Cooldown",
               "upgrade_resource": "Elixir",
               "levels": [
                 {
@@ -12192,7 +12192,7 @@
           "modules": [
             {
               "_id": 102000048,
-              "name": "Goblin Thrower Hitpoints",
+              "name": "Goblin Thrower - Hitpoints",
               "upgrade_resource": "Dark Elixir",
               "levels": [
                 {
@@ -12289,7 +12289,7 @@
             },
             {
               "_id": 102000049,
-              "name": "Goblin Thrower Spear Goblin Level",
+              "name": "Goblin Thrower - Spear Goblin Level",
               "upgrade_resource": "Elixir",
               "levels": [
                 {
@@ -12386,7 +12386,7 @@
             },
             {
               "_id": 102000050,
-              "name": "Goblin Thrower Ability Level",
+              "name": "Goblin Thrower - Ability Level",
               "upgrade_resource": "Gold",
               "levels": [
                 {
