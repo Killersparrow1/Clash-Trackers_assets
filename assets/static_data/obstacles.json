@@ -1,0 +1,680 @@
+{
+  "items": [
+    {
+      "_id": 8000021,
+      "name": "2012 Clashmas Tree",
+      "TID": {
+        "name": "TID_2012_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 50000,
+      "village": "home"
+    },
+    {
+      "_id": 8000028,
+      "name": "2013 Clashmas Tree",
+      "TID": {
+        "name": "TID_2013_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000031,
+      "name": "Halloween Headstone",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2014"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000032,
+      "name": "2014 Clashmas Tree",
+      "TID": {
+        "name": "TID_2014_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000036,
+      "name": "Halloween Cauldron",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2015"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000037,
+      "name": "2015 Clashmas Tree",
+      "TID": {
+        "name": "TID_2015_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000039,
+      "name": "Scary Pumpkin",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2016"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000040,
+      "name": "2016 Clashmas Tree",
+      "TID": {
+        "name": "TID_2016_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000065,
+      "name": "5th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2017"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000067,
+      "name": "Halloween Obstacle",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2017"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000068,
+      "name": "Fireworks Stash",
+      "TID": {
+        "name": "TID_OBSTACLE_CNY2017"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gold",
+      "loot_count": 25000,
+      "village": "home"
+    },
+    {
+      "_id": 8000069,
+      "name": "2017 Clashmas Tree",
+      "TID": {
+        "name": "TID_2017_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000070,
+      "name": "Fortune Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_FORTUNE_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 1000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000071,
+      "name": "6th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2018"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000072,
+      "name": "2018 Clashmas Tree",
+      "TID": {
+        "name": "TID_2018_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000073,
+      "name": "Witch's Hat",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2018"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000074,
+      "name": "Spike-y Cactus",
+      "TID": {
+        "name": "TID_OBSTACLE_SPIKE"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000075,
+      "name": "Glowy Lantern",
+      "TID": {
+        "name": "TID_OBSTACLE_LANTERN_CNY2019"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 1000,
+      "loot_resource": "Builder Elixir",
+      "loot_count": 75000,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000076,
+      "name": "7th Birthday Surprise",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2019"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 7777,
+      "loot_resource": "Elixir",
+      "loot_count": 77777,
+      "village": "home"
+    },
+    {
+      "_id": 8000077,
+      "name": "Spooky Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2019"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000078,
+      "name": "2019 Clashmas Tree",
+      "TID": {
+        "name": "TID_2019_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000079,
+      "name": "Glowy Lantern",
+      "TID": {
+        "name": "TID_OBSTACLE_LANTERN_CNY2019"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 7777,
+      "loot_resource": "Elixir",
+      "loot_count": 77777,
+      "village": "home"
+    },
+    {
+      "_id": 8000080,
+      "name": "8th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2020"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 8888,
+      "loot_resource": "Gold",
+      "loot_count": 88888,
+      "village": "home"
+    },
+    {
+      "_id": 8000081,
+      "name": "Vacant Tomb",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2020"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000082,
+      "name": "2020 Clashmas Tree",
+      "TID": {
+        "name": "TID_2020_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000083,
+      "name": "Lucky Shrub",
+      "TID": {
+        "name": "TID_OBSTACLE_CNY2021"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 7777,
+      "loot_resource": "Elixir",
+      "loot_count": 77777,
+      "village": "home"
+    },
+    {
+      "_id": 8000084,
+      "name": "9th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2021"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 9999,
+      "loot_resource": "Gold",
+      "loot_count": 99999,
+      "village": "home"
+    },
+    {
+      "_id": 8000085,
+      "name": "\\qFriendly\\q Flower",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2021"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000086,
+      "name": "2021 Clashmas Tree",
+      "TID": {
+        "name": "TID_2021_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000087,
+      "name": "10th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2022"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": "Gold",
+      "loot_count": 101010,
+      "village": "home"
+    },
+    {
+      "_id": 8000088,
+      "name": "Trick or Treat?",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2022"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000089,
+      "name": "2022 Clashmas Tree",
+      "TID": {
+        "name": "TID_2022_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000090,
+      "name": "Rabbit Lantern",
+      "TID": {
+        "name": "TID_OBSTACLE_LNY_LANTERN_2023"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 7777,
+      "loot_resource": "Elixir",
+      "loot_count": 77777,
+      "village": "home"
+    },
+    {
+      "_id": 8000108,
+      "name": "11th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2023"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 1100,
+      "loot_resource": "Gold",
+      "loot_count": 11000,
+      "village": "home"
+    },
+    {
+      "_id": 8000110,
+      "name": "Sinister Sapling",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2023"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000111,
+      "name": "2023 Clashmas Tree",
+      "TID": {
+        "name": "TID_2023_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000113,
+      "name": "Lucky Letterbox",
+      "TID": {
+        "name": "TID_OBSTACLE_LNY2024"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 8888,
+      "loot_resource": "Elixir",
+      "loot_count": 88888,
+      "village": "home"
+    },
+    {
+      "_id": 8000115,
+      "name": "Mysterious Object",
+      "TID": {
+        "name": "TID_OBSTACLE_BALL"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 3600,
+      "loot_resource": "Gems",
+      "loot_count": 9,
+      "village": "home"
+    },
+    {
+      "_id": 8000116,
+      "name": "12th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2024"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 1200,
+      "loot_resource": "Gold",
+      "loot_count": 12000,
+      "village": "home"
+    },
+    {
+      "_id": 8000117,
+      "name": "Ghost Post",
+      "TID": {
+        "name": "TID_OBSTACLE_CLASHWEEN_2024"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000127,
+      "name": "2024 Clashmas Tree",
+      "TID": {
+        "name": "TID_2024_CLASHMAS_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000128,
+      "name": "Snake Sculpture",
+      "TID": {
+        "name": "TID_OBSTACLE_LNY2025_EGG"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 888,
+      "loot_resource": "Elixir",
+      "loot_count": 8888,
+      "village": "home"
+    },
+    {
+      "_id": 8000129,
+      "name": "Money in the Bank",
+      "TID": {
+        "name": "TID_OBSTACLE_APRIL25"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 41,
+      "loot_resource": "Gold",
+      "loot_count": 41000,
+      "village": "home"
+    },
+    {
+      "_id": 8000131,
+      "name": "13th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2025"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 13,
+      "loot_resource": "Gold",
+      "loot_count": 13000,
+      "village": "home"
+    },
+    {
+      "_id": 8000132,
+      "name": "Shiny Ore Meteorite",
+      "TID": {
+        "name": "TID_OBSTACLE_COMMON_ORE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 18181,
+      "loot_resource": "Shiny Ore",
+      "loot_count": 181,
+      "village": "home"
+    },
+    {
+      "_id": 8000133,
+      "name": "Glowy Ore Meteorite",
+      "TID": {
+        "name": "TID_OBSTACLE_RARE_ORE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 18181,
+      "loot_resource": "Glowy Ore",
+      "loot_count": 18,
+      "village": "home"
+    },
+    {
+      "_id": 8000134,
+      "name": "Starry Ore Meteorite",
+      "TID": {
+        "name": "TID_OBSTACLE_EPIC_ORE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Dark Elixir",
+      "clear_cost": 181,
+      "loot_resource": "Starry Ore",
+      "loot_count": 2,
+      "village": "home"
+    },
+    {
+      "_id": 8000135,
+      "name": "Cursed Seedling",
+      "TID": {
+        "name": "TID_OBSTACLE_COSMICTREE"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 25000,
+      "loot_resource": "Elixir",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000136,
+      "name": "Kumquat Tree",
+      "TID": {
+        "name": "TID_DECO_KUMQUAT_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 888,
+      "loot_resource": "Elixir",
+      "loot_count": 8888,
+      "village": "home"
+    },
+    {
+      "_id": 8000137,
+      "name": "2025 Clashmas Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_XMAS_TREE_2025"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000138,
+      "name": "14th Anniversary Cake",
+      "TID": {
+        "name": "TID_OBSTACLE_BIRTHDAY2026"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 14,
+      "loot_resource": "Gold",
+      "loot_count": 14000,
+      "village": "home"
+    },
+    {
+      "_id": 8000139,
+      "name": "Curious Stump",
+      "TID": {
+        "name": "TID_OBSTACLE_HALLOWEEN2026"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 2026,
+      "loot_resource": "Elixir",
+      "loot_count": 100000,
+      "village": "home"
+    }
+  ]
+}
