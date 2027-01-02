@@ -1,7 +1,14 @@
 {
   "version": 1,
   "note": "Event list the app downloads. The app reads only 'overrides' and 'extra'. Everything whose name starts with an underscore is help for the person editing this file and is ignored by the app. To change a built-in event, copy its block from '_template_overrides' into 'overrides' (keep only the keys you want to change), and remove the underscore part. To add a one-off event, copy '_template_extra' into 'extra'. Times are UTC. A picture is a path in the Clash-Trackers_assets repository after 'assets/', ending in .webp.",
-  "overrides": {},
+  "overrides": {
+      "clan_games": {
+      "day": 22,
+      "hour": 8,
+      "lengthDays": 6,
+      "icon": "events/clan_games.webp"
+      }
+  },
   "extra": [
     {
       "id": "clash_of_cards_s2",
