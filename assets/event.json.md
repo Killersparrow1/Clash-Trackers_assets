@@ -69,7 +69,7 @@ Example: Clan Games start on the 20th at 09:00 UTC, last 5 days, with a new pict
 
 Good to know:
 
-- Normally the app takes the Raid Weekend and the season end from the ClashKing dates service, and uses the usual schedule when that is not available. As soon as you set a schedule key (anything except `icon`) for `raid_weekend` or `season_end`, **your values win** over ClashKing. An `icon` on its own changes nothing else.
+- The Raid Weekend and the season end use the app's usual schedule (the app no longer asks ClashKing for dates). If Supercell changes them, set the schedule keys for `raid_weekend` or `season_end` in `overrides`. An `icon` on its own changes nothing else.
 - These settings apply to every month. If only one month is different, add that month as a one-off event in `extra`, or change it and change it back afterwards.
 - Phones show a one-off event in the same list, sorted by how soon it starts or ends. Event alerts (if switched on in the app) also cover one-off events.
 
@@ -93,6 +93,10 @@ Good to know:
 4. Check the JSON is valid (paste it into any JSON checker, or look for a missing comma or quote).
 5. Commit to `main`. Wait about 5 minutes, restart the app, open the Clash tab.
 6. Delete events that have ended now and then. The app hides them anyway.
+
+### Automatic check
+
+The workflow `.github/workflows/validate.yml` checks `assets/events.json` and `assets/static_data.json` every time you commit them. Open the **Actions** tab (or look for the red cross next to the commit) and read the messages: it points at the exact problem (invalid JSON, an unknown event id, a value out of range, an `end` before `start`, a picture that does not exist). A green tick means the app will read the file as you meant it.
 
 ### If an event does not show
 
